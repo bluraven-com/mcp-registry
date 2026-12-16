@@ -1,0 +1,24 @@
+name: fhirfly
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: health
+  tags:
+    - health
+    - healthcare
+    - fhir
+    - medical-coding
+    - drug-data
+    - remote
+about:
+  title: FHIRfly
+  description: Healthcare reference data for AI agents, with source citations. 62 read-only tools covering NDC, RxNorm, ICD-10, LOINC, SNOMED CT, NPI, HCPCS, FDA drug labels and Medicare claims edits.
+  icon: https://fhirfly.io/web-app-manifest-512x512.png
+remote:
+  transport_type: streamable-http
+  url: https://api.fhirfly.io/mcp
+oauth:
+  - provider: fhirfly
+    secret: fhirfly.personal_access_token
+    env: FHIRFLY_PERSONAL_ACCESS_TOKEN
